@@ -1,0 +1,49 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "The Tale of Naruto Uzumaki",
+      "body": "Naruto Uzumaki is a shinobi of Konohagakure's Uzumaki clan. He became the jinchūriki of the Nine-Tails on the day of his birth — a fate that caused him to be shunned by most of Konoha throughout his childhood. After joining Team Kakashi, Naruto worked hard to gain the village's acknowledgement all the while chasing his dream to become Hokage.",
+      "author": "Jiraiya",
+      "date": "October 10, 2023",
+      "readingTime": "5 min read",
+      "category": "Biography"
+    },
+    {
+      "id": "2",
+      "title": "The Sharingan's Power",
+      "body": "The Sharingan is the dōjutsu kekkei genkai of the Uchiha clan that appears selectively among its members. It is regarded as one of the 'Three Great Dōjutsu', the others being the Byakugan and the Rinnegan. While its powers originated from Kaguya Ōtsutsuki's Rinne Sharingan, its independent form was first manifested by Indra Ōtsutsuki.",
+      "author": "Kakashi Hatake",
+      "date": "November 15, 2023",
+      "readingTime": "4 min read",
+      "category": "Lore"
+    },
+    {
+      "id": "3",
+      "title": "Chakra Control Training",
+      "body": "Chakra is essential to even the most basic technique. Through various methods, the most common of which is hand seals, chakra can be controlled and manipulated to create an effect that would not be possible otherwise, such as walking on water, exhaling fire, or creating illusions.",
+      "author": "Sakura Haruno",
+      "date": "December 01, 2023",
+      "readingTime": "3 min read",
+      "category": "Training"
+    },
+    {
+      "id": "4",
+      "title": "The Akatsuki Organization",
+      "body": "Akatsuki was a group of shinobi that existed outside the usual system of hidden villages. Over the course of several decades, Akatsuki took different forms and was led by different individuals. Though each iteration was viewed as either subversives or criminals, all sought to make the world a better place through their own means.",
+      "author": "Itachi Uchiha",
+      "date": "January 05, 2024",
+      "readingTime": "6 min read",
+      "category": "History"
+    },
+    {
+      "id": "5",
+      "title": "Ramen Ichiraku: A History",
+      "body": "Ramen Ichiraku is a ramen restaurant in Konohagakure. It was founded by Teuchi thirty-four years before the start of Part II. Although it is small and has a modest appearance, Ramen Ichiraku has always been popular with Naruto Uzumaki.",
+      "author": "Teuchi",
+      "date": "February 20, 2024",
+      "readingTime": "2 min read",
+      "category": "Culture"
+    }
+  ]
+}
